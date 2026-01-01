@@ -1,0 +1,17 @@
+pool_size: 4
+max_num_jobs:
+randomly_run_jobs: False
+max_mem: 16
+jobs_per_instance: 1
+bid_amount: 1
+gpu_memory:
+avoid_nodes:
+use_highend_gpus: True
+cpu_count: 1
+gpu_count: 1
+concurrency_limits: 0
+username: blusque
+log_dir: /home/blusque/.log/soma/motionpersona_parallel
+jobs_unique_name: motionpersona_parallel
+max_run_time:
+max_auto_retries:

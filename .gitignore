@@ -128,3 +128,16 @@ dmypy.json
 # Pyre type checker
 .pyre/
 .idea/
+
+# support files that contains data
+support_files/*
+
+# output
+output/
+
+# data folder
+data/
+
+# stage internal results
+*_stage*/
+
